@@ -116,6 +116,42 @@ Ce qu'est un élément dépend de l'écran :
 - **Avis** : F1 dit le message, ses détails s'il en a, et l'option sélectionnée. F2, le
   message et l'option. F3, seulement les détails.
 
+## Les cinq façons de dire une commande
+
+Dans le jeu, une commande est une rangée d'images : des flèches, des boutons, un plus. Le
+mod en fait des mots, et comme les joueurs arrivent d'endroits différents (la salle
+d'arcade, les forums, ou ni l'un ni l'autre), il propose cinq façons d'entendre la même
+chose. F10, ou un clic du stick droit, passe de l'une à l'autre, et celle choisie est
+gardée pour la prochaine fois.
+
+Une même commande, un quart de cercle avant et coup de poing fort, dans les cinq :
+
+| Notation | Comment ça sonne |
+|---|---|
+| Normal | bas, diagonale bas avant, avant plus Coup de poing fort |
+| Arcade | quart de cercle avant, Coup de poing fort |
+| Arcade simplifié | QCF, C |
+| FGC | 2 3 6, Coup de poing fort |
+| FGC simplifié | 2 3 6, C |
+
+- **Normal** nomme chaque flèche et ne présume rien. La plus longue à entendre, et celle
+  par laquelle commencer : une diagonale s'appelle une diagonale, une entrée n'est donc
+  jamais prise pour deux.
+- **Arcade** nomme la forme que dessine la main plutôt que les flèches qu'elle traverse :
+  quart de cercle, demi-cercle, dragon punch et leurs inverses. C'est ainsi que les
+  joueurs se disent une commande à voix haute.
+- **FGC** utilise les chiffres du pavé numérique, ceux que la communauté écrit : 2 c'est
+  bas, 6 c'est avant, 3 la diagonale entre les deux. Avant, c'est là où regarde ton
+  combattant, les chiffres ne changent donc pas quand tu changes de côté.
+- **Simplifié** n'ajoute rien, il raccourcit les deux précédentes : la forme devient ce
+  qu'un joueur écrit (QCF, HCB, DP) et les boutons deviennent les lettres de la borne, A
+  coup de poing rapide, B coup de pied rapide, C coup de poing fort, D coup de pied fort.
+  La plus rapide à entendre, une fois l'abréviation acquise.
+
+Deux boutons dessinés collés se pressent ensemble, et sont joints par un plus dans toutes
+les notations. Une suite de flèches qu'aucune forme n'explique est lue flèche par flèche :
+plus long, mais jamais faux.
+
 ## Signaler un problème
 
 Appuyez sur **F9** au moment où quelque chose est mal lu, quittez le jeu normalement et

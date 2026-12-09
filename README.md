@@ -112,6 +112,41 @@ What an item is depends on the screen:
 - **Notices**: F1 says the message, its details if it has any, and the selected option.
   F2, the message and the option. F3, only the details.
 
+## The five ways a command is said
+
+A command in the game is a row of pictures: arrows, buttons, a plus. The mod turns that
+row into words, and because players arrive from different places (the arcade, the forums,
+or neither) it offers five ways of hearing the same thing. F10, or a click of the right
+stick, moves between them, and the one you pick is kept for next time.
+
+One command, a quarter circle forward and heavy punch, in all five:
+
+| Notation | How it sounds |
+|---|---|
+| Normal | down, diagonal down forward, forward plus Heavy punch |
+| Arcade | quarter circle forward, Heavy punch |
+| Arcade simplified | QCF, C |
+| FGC | 2 3 6, Heavy punch |
+| FGC simplified | 2 3 6, C |
+
+- **Normal** names every arrow and takes nothing for granted. The longest to hear, and the
+  one to start with: a diagonal is called a diagonal, so one input is never mistaken for
+  two.
+- **Arcade** names the shape your hand draws instead of the arrows it passes through:
+  quarter circle, half circle, dragon punch and their reverses. It is how players say a
+  command out loud to each other.
+- **FGC** uses the numpad digits the community writes in: 2 is down, 6 is forward, 3 the
+  diagonal between them. Forward is wherever your fighter faces, so the digits stay the
+  same after you change sides.
+- **Simplified** adds nothing of its own, it shortens the two above: the shape becomes
+  what a player writes down (QCF, HCB, DP) and the buttons become the cabinet's letters,
+  A light punch, B light kick, C heavy punch, D heavy kick. The quickest to hear, once the
+  shorthand is yours.
+
+Two buttons drawn touching are pressed together, and are joined by a plus in every
+notation. A run of arrows that no shape accounts for is read arrow by arrow: longer, but
+never wrong.
+
 ## Reporting a problem
 
 Press **F9** at the moment something reads wrong, then quit the game normally and send

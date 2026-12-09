@@ -115,6 +115,41 @@ Qué es un elemento depende de la pantalla:
 - **Avisos**: F1 dice el mensaje, su detalle si lo tiene y la opción seleccionada. F2, el
   mensaje y la opción. F3, solo el detalle.
 
+## Las cinco formas de decir un comando
+
+En el juego un comando es una fila de dibujos: flechas, botones, un más. El mod convierte
+esa fila en palabras, y como cada jugador llega desde un lugar distinto (el salón de
+arcade, los foros, o ninguno), ofrece cinco formas de escuchar lo mismo. Se cambia con F10
+o con un clic del stick derecho, y la que elijas queda guardada para la próxima.
+
+Un mismo comando, un cuarto de círculo adelante y golpe fuerte, en las cinco:
+
+| Notación | Cómo suena |
+|---|---|
+| Normal | abajo, diagonal abajo adelante, adelante más Golpe fuerte |
+| Arcade | cuarto de círculo adelante, Golpe fuerte |
+| Arcade simplificado | QCF, C |
+| FGC | 2 3 6, Golpe fuerte |
+| FGC simplificado | 2 3 6, C |
+
+- **Normal** nombra cada flecha y no da nada por sabido. Es la más larga de escuchar y la
+  primera que conviene usar: a una diagonal la llama diagonal, así que nunca se confunde
+  una entrada con dos.
+- **Arcade** nombra la figura que dibuja la mano en lugar de las flechas por las que pasa:
+  cuarto de círculo, medio círculo, dragon punch y sus inversos. Es como los jugadores se
+  dicen un comando en voz alta.
+- **FGC** usa los números del teclado numérico, los que escribe la comunidad: 2 es abajo,
+  6 es adelante y 3 la diagonal entre los dos. Adelante es hacia donde mira tu luchador,
+  así que los números no cambian al cambiar de lado.
+- **Simplificado** no agrega nada propio, acorta las dos anteriores: la figura pasa a ser
+  lo que un jugador escribe (QCF, HCB, DP) y los botones pasan a ser las letras del
+  gabinete, A golpe suave, B patada suave, C golpe fuerte, D patada fuerte. Es la más
+  rápida de escuchar, una vez que la abreviatura ya es tuya.
+
+Dos botones dibujados pegados se pulsan juntos, y van unidos por un más en todas las
+notaciones. Una serie de flechas que no corresponde a ninguna figura se lee flecha por
+flecha: más larga, pero nunca equivocada.
+
 ## Informar un problema
 
 Pulsa **F9** en el momento en que algo se lea mal, cierra el juego normalmente y envía

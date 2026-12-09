@@ -119,6 +119,41 @@ Was ein Eintrag ist, hängt vom Bildschirm ab:
 - **Hinweise**: F1 sagt die Nachricht, ihre Details, falls vorhanden, und die gewählte
   Option. F2 die Nachricht und die Option. F3 nur die Details.
 
+## Die fünf Arten, ein Kommando zu sagen
+
+Ein Kommando ist im Spiel eine Reihe von Bildern: Pfeile, Tasten, ein Plus. Die Mod macht
+daraus Worte, und weil Spieler von verschiedenen Orten kommen (der Spielhalle, den Foren,
+oder keinem davon), bietet sie fünf Arten, dasselbe zu hören. F10 oder ein Klick auf den
+rechten Stick wechselt zwischen ihnen, und die gewählte bleibt für das nächste Mal.
+
+Ein Kommando, Viertelkreis vorwärts und schwerer Schlag, in allen fünf:
+
+| Notation | Wie es klingt |
+|---|---|
+| Normal | runter, diagonal runter vorwärts, vorwärts plus Schwerer Schlag |
+| Arcade | Viertelkreis vorwärts, Schwerer Schlag |
+| Arcade vereinfacht | QCF, C |
+| FGC | 2 3 6, Schwerer Schlag |
+| FGC vereinfacht | 2 3 6, C |
+
+- **Normal** benennt jeden Pfeil und setzt nichts voraus. Am längsten zu hören und die
+  Notation für den Anfang: eine Diagonale heißt Diagonale, so wird eine Eingabe nie für
+  zwei gehalten.
+- **Arcade** benennt die Form, die die Hand zeichnet, statt der Pfeile, die sie berührt:
+  Viertelkreis, Halbkreis, Dragon Punch und ihre Umkehrungen. So sagen Spieler einander
+  ein Kommando laut.
+- **FGC** nutzt die Ziffern des Nummernblocks, die die Community schreibt: 2 ist runter, 6
+  ist vorwärts, 3 die Diagonale dazwischen. Vorwärts ist dorthin, wohin dein Kämpfer
+  schaut, die Ziffern bleiben also nach einem Seitenwechsel gleich.
+- **Vereinfacht** fügt nichts Eigenes hinzu, es kürzt die beiden darüber: die Form wird
+  das, was ein Spieler schreibt (QCF, HCB, DP), und die Tasten werden die Buchstaben des
+  Automaten, A leichter Schlag, B leichter Kick, C schwerer Schlag, D schwerer Kick. Am
+  schnellsten zu hören, sobald die Kurzform die eigene ist.
+
+Zwei Tasten, die sich berühren, werden zusammen gedrückt und in jeder Notation mit einem
+Plus verbunden. Eine Folge von Pfeilen, zu der keine Form passt, wird Pfeil für Pfeil
+gelesen: länger, aber niemals falsch.
+
 ## Ein Problem melden
 
 Drücke **F9** in dem Moment, in dem etwas falsch gelesen wird, beende das Spiel normal und

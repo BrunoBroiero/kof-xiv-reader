@@ -117,6 +117,41 @@ Cosa sia un elemento dipende dalla schermata:
 - **Avvisi**: F1 dice il messaggio, i suoi dettagli se ne ha, e l'opzione selezionata.
   F2, il messaggio e l'opzione. F3, solo i dettagli.
 
+## I cinque modi di dire un comando
+
+Nel gioco un comando è una fila di immagini: frecce, tasti, un più. La mod la trasforma in
+parole e, poiché i giocatori arrivano da posti diversi (la sala giochi, i forum, o nessuno
+dei due), offre cinque modi di sentire la stessa cosa. F10, o un clic dello stick destro,
+passa da uno all'altro, e quello scelto resta per la volta successiva.
+
+Lo stesso comando, un quarto di cerchio avanti e pugno forte, in tutti e cinque:
+
+| Notazione | Come suona |
+|---|---|
+| Normal | giù, diagonale giù avanti, avanti più Pugno forte |
+| Arcade | quarto di cerchio avanti, Pugno forte |
+| Arcade semplificato | QCF, C |
+| FGC | 2 3 6, Pugno forte |
+| FGC semplificato | 2 3 6, C |
+
+- **Normal** nomina ogni freccia e non dà nulla per scontato. Il più lungo da sentire e
+  quello da cui partire: una diagonale si chiama diagonale, così un input non viene mai
+  preso per due.
+- **Arcade** nomina la forma che disegna la mano invece delle frecce che attraversa:
+  quarto di cerchio, mezzo cerchio, dragon punch e i loro inversi. È come i giocatori si
+  dicono un comando a voce.
+- **FGC** usa le cifre del tastierino numerico, quelle che scrive la comunità: 2 è giù, 6
+  è avanti, 3 la diagonale tra le due. Avanti è dove guarda il tuo lottatore, quindi le
+  cifre non cambiano quando cambi lato.
+- **Semplificato** non aggiunge nulla di suo, accorcia i due di sopra: la forma diventa
+  quello che un giocatore scrive (QCF, HCB, DP) e i tasti diventano le lettere del cabinato,
+  A pugno leggero, B calcio leggero, C pugno forte, D calcio forte. Il più rapido da
+  sentire, una volta che l'abbreviazione è tua.
+
+Due tasti disegnati attaccati si premono insieme, e sono uniti da un più in ogni
+notazione. Una serie di frecce che nessuna forma spiega viene letta freccia per freccia:
+più lunga, ma mai sbagliata.
+
 ## Segnalare un problema
 
 Premi **F9** nel momento in cui qualcosa viene letto male, chiudi il gioco normalmente e

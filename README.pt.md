@@ -116,6 +116,40 @@ O que é um item depende da tela:
 - **Avisos**: F1 diz a mensagem, seus detalhes se houver, e a opção selecionada. F2, a
   mensagem e a opção. F3, só os detalhes.
 
+## As cinco formas de dizer um comando
+
+No jogo, um comando é uma fila de desenhos: setas, botões, um mais. O mod transforma essa
+fila em palavras e, como cada jogador chega de um lugar diferente (o fliperama, os fóruns,
+ou nenhum deles), oferece cinco formas de ouvir a mesma coisa. F10, ou um clique do
+analógico direito, alterna entre elas, e a escolhida fica guardada para a próxima vez.
+
+O mesmo comando, um quarto de círculo para frente e soco forte, nas cinco:
+
+| Notação | Como soa |
+|---|---|
+| Normal | baixo, diagonal baixo frente, frente mais Soco forte |
+| Arcade | quarto de círculo frente, Soco forte |
+| Arcade simplificado | QCF, C |
+| FGC | 2 3 6, Soco forte |
+| FGC simplificado | 2 3 6, C |
+
+- **Normal** nomeia cada seta e não pressupõe nada. É a mais longa de ouvir e a primeira a
+  usar: uma diagonal se chama diagonal, então uma entrada nunca é confundida com duas.
+- **Arcade** nomeia a forma que a mão desenha em vez das setas por onde ela passa: quarto
+  de círculo, meio círculo, dragon punch e seus inversos. É como os jogadores dizem um
+  comando em voz alta.
+- **FGC** usa os números do teclado numérico, os que a comunidade escreve: 2 é baixo, 6 é
+  frente e 3 a diagonal entre os dois. Frente é para onde o seu lutador olha, então os
+  números não mudam quando você troca de lado.
+- **Simplificado** não acrescenta nada próprio, encurta as duas acima: a forma passa a ser
+  o que um jogador escreve (QCF, HCB, DP) e os botões passam a ser as letras do gabinete,
+  A soco fraco, B chute fraco, C soco forte, D chute forte. É a mais rápida de ouvir,
+  quando a abreviação já é sua.
+
+Dois botões desenhados juntos são pressionados ao mesmo tempo, e vão unidos por um mais em
+todas as notações. Uma sequência de setas que nenhuma forma explica é lida seta por seta:
+mais longa, mas nunca errada.
+
 ## Relatar um problema
 
 Pressione **F9** no momento em que algo for lido errado, feche o jogo normalmente e envie
