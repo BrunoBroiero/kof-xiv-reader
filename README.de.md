@@ -8,155 +8,134 @@
 > sind willkommen.
 
 Eine Screenreader-Mod für **THE KING OF FIGHTERS XIV** (Steam, PC). Sie liest die Menüs,
-die Geschichte, die Listen und den Text auf dem Bildschirm mit dem Screenreader vor, den du
-schon benutzt — NVDA, JAWS und die anderen —, damit das Spiel ohne Sehen spielbar ist.
+die Geschichte, die Kommandolisten, die Trials und den Text auf dem Bildschirm mit dem
+Screenreader vor, den du schon benutzt (NVDA, JAWS, ...), in der Sprache, in der das Spiel
+läuft.
 
-Sie spricht **in der Sprache, in der das Spiel läuft**, welche der elf es auch ist, denn
-fast alles, was sie sagt, ist der Text des Spiels selbst und nicht der der Mod.
+Von Bruno Broiero, mit Hilfe von Claude.
 
-## Was sie liest
+## Was sie tut
 
-- **Menüs und Optionen**: der Bildschirm, den du betreten hast, der Eintrag mit dem Fokus
-  und seine Beschreibung; der Name einer Einstellung, worauf sie steht und was eine
-  Änderung bewirkt hat.
-- **Steuerung**: der Steuerungsbildschirm, aus den Optionen und aus dem Pausenmenü —
-  welches Gerät jeder Spieler benutzt, womit jede Aktion belegt ist, und die Belegung
-  selbst: die übernommene Taste oder der Knopf und was dabei verdrängt wurde.
-  Tastaturtasten werden so gelesen, wie das Spiel sie schreibt. Die Knöpfe eines
-  Controllers werden noch nicht gelesen — die Belegungen, die das Spiel seinem Bildschirm
-  übergibt, werden noch entschlüsselt —, daher nennen die Zeilen eines Controllers nur
-  die Aktion.
-- **Story-Modus**: jede Dialogzeile und jedes Ende — in diesem Spiel ohne Sprachausgabe und
-  daher ohne die Mod nicht zugänglich.
-- **Kommandolisten**: wie ein Move ausgeführt wird, in fünf Schreibweisen (F10 wechselt):
-  die Worte des Spiels, Arcade, Arcade vereinfacht, FGC, FGC vereinfacht.
-- **Trials und Tutorial**: die geforderte Combo, Schritt für Schritt, und der Text jeder
-  Lektion mit den Eingaben im Satz.
-- **Charakterauswahl**: die Kämpfer, das Anpassungsfenster (Farbe und Kostüm) und der
-  Reihenfolge-Bildschirm, samt Gegner und den Bossstufen drei gegen eins.
-- **Spielerdaten**: Aufzeichnungen, Ranglisten, dein Profil und deine Karte,
-  Charakteraufzeichnungen und -daten.
-- **Galerie**: Illustrationen, Gegenstände, Filme und Klänge, und was noch gesperrt ist.
-- **Der Kampf selbst, auf Anfrage**: Lebensbalken, Powerbalken und die Uhr des
-  Zeitangriffs, aus dem HUD des Spiels gelesen (siehe Tasten unten).
-- **Online**: das Menü, der Ranglistenkampf mit seiner ersten Frage und seinen
-  Sucheinstellungen, die Kampfliste, die Wiederholungen samt der Teams, die sie gespielt
-  haben, und das Online-Profil.
-- **Hinweise, Bestätigungen und Systemmeldungen**, wo sie auch erscheinen.
+- **Menüs und Optionen**: der Bildschirm, auf dem du bist, der Eintrag mit Fokus und seine
+  Beschreibung, jede Einstellung und ihr Wert.
+- **Steuerung**: welches Gerät jeder Spieler benutzt und womit jede Aktion belegt ist,
+  Tastaturtasten wie Controller-Knöpfe.
+- **Story-Modus**: jede Dialogzeile und jedes Ende.
+- **Kommandolisten**: wie jede Technik ausgeführt wird, in fünf Schreibweisen (F10
+  wechselt).
+- **Trials und Tutorial**: die verlangte Kombo, Schritt für Schritt, und der Text jeder
+  Lektion.
+- **Charakterwahl, Spielerdaten, Galerie, Online-Menüs und Wiederholungen.**
+- **Der Kampf, auf Abruf**: Leben, Powerbalken und die Uhr des Zeitangriffs (siehe
+  Tasten).
+- **Hinweise, Bestätigungen und Systemmeldungen**, wo immer sie erscheinen.
 
-Tastenhinweise, Layout-Füllungen und Seitenzähler werden **absichtlich nicht** gesprochen.
+## Download
 
-## Was noch fehlt
-
-- **Online-Räume**: die Lobbys für freie Kämpfe und Online-Training — Spielerliste,
-  Warteschlange und Wartebildschirme.
-- **Die Bildschirme um einen Online-Kampf**: der gefundene Gegner und die Online-Ergebnisse
-  mit Rangpunkten. Beide brauchen eine zweite Person, also ist keines davon getestet.
-- **Eine Wiederholung ansehen**: die Steuerung der Wiedergabe.
-
-## Voraussetzungen
-
-- Die Steam-PC-Version von KOF XIV.
-- Ein laufender Screenreader (NVDA, JAWS, ...). Die Mod spricht über
-  [PRISM](https://github.com/ethindp/prism), das den gerade aktiven benutzt.
-- Windows x64.
+Die neueste Version liegt unter [Releases](../../releases): ein Zip mit den drei Dateien
+unten und dieser README in jeder Sprache des Spiels.
 
 ## Installation
 
-Kopiere drei Dateien in den Spielordner, neben `kofxiv.exe`:
+Du brauchst die Steam-PC-Version von KOF XIV, Windows x64 und einen laufenden Screenreader.
+
+Kopiere die drei Dateien aus dem Zip in den Spielordner, neben `kofxiv.exe`:
 
 ```
-winmm.dll     die Mod
-prism.dll     PRISM
-tolk.dll      die NVDA/JAWS-Anbindung von PRISM
+winmm.dll
+prism.dll
+tolk.dll
 ```
 
-Sonst ändert sich nichts, und keine Spieldatei wird geändert oder umbenannt. Zum
-Deinstallieren lösche diese drei Dateien.
+Starte das Spiel. Die Mod sagt "KOF XIV Reader", sobald sie läuft. Keine Spieldatei wird
+verändert oder umbenannt.
 
-Die Mod wird geladen, weil das Spiel `winmm.dll` benutzt; die Kopie im Spielordner leitet
-jede Funktion dieser Bibliothek an die echte in `System32` weiter, sodass nichts anderes im
-Prozess etwas davon merkt.
+Zum Deinstallieren lösche diese drei Dateien.
 
 ## Tasten
 
+Außerhalb eines Kampfes:
+
 | Taste | Was sie tut |
 |-------|-------------|
-| Oben / Unten | Durch das gehen, was ein Bildschirm bereithält — eine Kommandoliste, eine Punktetabelle, den Abspann. Bei offenem Dialog bewegen sie dessen Auswahl |
-| F1 | Alles sagen, was der Bildschirm bereithält. Bei offenem Dialog: die Meldung, was sie zeigt (Spieler, Datum und Modus einer Wiederholung) und die Option mit Fokus |
-| F2 | Einen Schritt zurück. Bei offenem Dialog: die Meldung und die Option mit Fokus |
-| F3 | Einen Schritt vor. Bei offenem Dialog: was sie über die Sache zeigt, nach der sie fragt |
-| Rechter Stick, im Kampf | Nach Seiten, wie die Balken auf dem Bildschirm liegen: links das Leben von Spieler 1, rechts das von Spieler 2; oben die Powerbalken von Spieler 1, unten die von Spieler 2 |
-| Klick des rechten Sticks, im Kampf | Beide Spieler zusammen: "PLAYER 1, 62%, POWER 2, PLAYER 2, 40%, POWER 1". Im Zeitangriff die bisher gebrauchte Zeit |
-| Rechter Stick, sonst | F1 bis F3 für das Gamepad: oben ist F2, unten ist F3, links und rechts sind F1, der Klick wechselt die Schreibweise wie F10. In einem Trial oder einer Lektion bleibt es so, auch der Klick: dort gehören die Richtungen dem Kämpfer, und die Eingaben zählen mehr als die Balken |
-| F10 | Wechselt die Schreibweise der Eingaben, durch die fünf Varianten |
-| F11, oder beide Stickklicks am Pad | Schaltet den ganzen Reader aus und wieder ein. Aus sagt er gar nichts; diese zwei antworten weiter, und jeder Start beginnt mit eingeschaltetem Reader |
-| F7 | Aufhören zu sprechen |
-| F8 | Sagt, welchen Screenreader die Mod gefunden hat — überhaupt etwas zu hören heißt, die Mod läuft |
-| F9 | Markiert diesen Moment im Protokoll, stumm: "hier ist das Problem" |
-| F5 | Diagnose: die nächsten Übersetzungen ausgeben und den Film nach dem fragen, was die Mod nicht lesen kann |
-| F6 | Das Diagnoseprotokoll ein- oder ausschalten (standardmäßig ein) |
+| F1, oder rechter Stick nach links oder rechts | Liest alles vor, was der Bildschirm zu lesen hat |
+| F2, oder rechter Stick nach oben | Vorheriger Eintrag |
+| F3, oder rechter Stick nach unten | Nächster Eintrag |
+| Hoch / Runter | Wie F2 und F3, auf Bildschirmen, auf denen die Pfeile nichts bewegen: Kommando-Listen, Tabellen, Credits |
+| F10, oder Klick des rechten Sticks | Wechselt, wie Kommandos gesagt werden, zwischen fünf Notationen |
 
-In einem **Survival**-Lauf sagen F1 bis F3 und die Richtungen des Sticks das verbleibende
-Leben in Prozent; in einem **Zeitangriff** die bisher gebrauchte Zeit, im Format der
-Ergebnisse.
+Im Kampf lesen dieselben Tasten Leben und Power-Leisten (POWER) des Spiels:
 
-Was ein Bildschirm bereithält, endet an seinen Enden und beginnt nicht von vorn: über das
-letzte Stück hinaus sagt nichts, und vor das erste zurück auch nicht. Diese Stille ist der
-Anfang und das Ende — die Schritte einer Combo, die Sätze einer Lektion, die Zeilen einer
-Tabelle. Was als ein einziges Stück gehalten wird, hat keine Enden und wird jedes Mal ganz
-gesagt.
+| Taste | Was sie tut |
+|-------|-------------|
+| F1, oder Klick des rechten Sticks | Beide Spieler: Leben und Power. Im Zeitangriff die bisherige Zeit |
+| F2, oder rechter Stick nach links | Leben von Spieler 1 |
+| F3, oder rechter Stick nach oben | Power von Spieler 1 |
+| F4, oder rechter Stick nach rechts | Leben von Spieler 2 |
+| F5, oder rechter Stick nach unten | Power von Spieler 2 |
+| F10 | Wechselt die Notation der Kommandos |
 
-**Die Mod hat keine eigenen Worte.** Alles, was sie sagt, ist Text des Spiels, in der
-Sprache des Spiels, oder ein Name. Wo sie etwas Eigenes sagen müsste — eine Lesetaste ohne
-etwas zu lesen, eine Markierung im Protokoll —, sagt sie nichts, und die Stille ist die
-Antwort. Schalter antworten mit den Worten des Spiels für ein und aus.
+In einer Prüfung und in der Einführung lesen die Tasten weiter die Kombo und die
+Lektion, nicht das Leben: siehe nächster Abschnitt.
 
-## Was die Mod schreibt
+Immer:
 
-`KofXIVReader.learned`, neben dem Protokoll, hält das Wenige, das das Spiel nur einmal
-zeigt: welche Kämpfer eine Kostümzeile im Anpassungsfenster haben. Das Spiel zeichnet diese
-Zeile beim ersten Mal und erwähnt sie danach nie wieder, also ist Sehen der einzige Weg, es
-zu erfahren. Es aufzuschreiben heißt, dass die Mod einmal hinterherhinkt statt bei jedem
-Start. Lösche die Datei, und sie lernt alles neu.
+| Taste | Was sie tut |
+|-------|-------------|
+| F11, oder beide Stick-Klicks zugleich | Schaltet den Reader aus und wieder ein. Jeder Start beginnt mit eingeschaltetem Reader |
+| F7 | Hört auf zu sprechen |
+| F8 | Sagt, welchen Screenreader die Mod gefunden hat |
+| F9 | Markiert diesen Moment im Log, still: „hier ist das Problem“ |
 
-`KofXIVReader.settings`, daneben, hält das, was du gewählt hast, statt dessen, was das Spiel
-gezeigt hat: bislang die Notation, in der Eingaben gelesen werden. Dass der Reader aus ist,
-wird bewusst nicht behalten — eine Mod, die sich das merkt, startet ein stummes Spiel, das
-nicht sagen kann, warum.
+## Was F1, F2, F3 und der rechte Stick lesen
+
+Viele Bildschirme zeigen mehr als das, was unter dem Cursor steht: eine Kommando-Liste,
+die Tabelle eines Ergebnisses, die Credits, die Kombo einer Prüfung. Die Mod liest das
+beim Ankommen nicht alles vor, das würde ewig dauern. Sie behält es und gibt es mit
+diesen Tasten her: F3 geht zum nächsten Eintrag, F2 zurück zum vorherigen, F1 sagt alles
+auf einmal. Am Ende sagt F3 nichts: so weißt du, dass nichts mehr kommt. Auf dem Pad
+macht der rechte Stick dasselbe: unten ist F3, oben F2, links oder rechts F1.
+
+Was ein Eintrag ist, hängt vom Bildschirm ab:
+
+- **Kommando-Liste** (aus dem Pausenmenü): jeder Move mit seiner Eingabe. Hoch und
+  Runter gehen auch. Links und Rechts blättern die Seite um, wie im Spiel. F10 wechselt
+  die Notation und wiederholt den Move in der neuen.
+- **Prüfung**: jeder Schritt der Kombo. Zu Beginn wird die ganze Kombo gesagt. Im Kampf
+  bleiben Tasten und Stick bei der Kombo statt beim Leben: F3 oder Stick unten der
+  nächste Schritt, F2 oder Stick oben der vorherige, F1 oder Stick zur Seite die ganze
+  Kombo, und der Klick wechselt die Notation. Die Pfeile bewegen den Kämpfer, nicht den
+  Reader. Öffnest du aus der Pause die Kommando-Liste, lesen die Tasten die Liste; beim
+  Schließen ist die Kombo wieder da.
+- **Einführung**: jeder Satz der Lektion. Tasten und Stick wie in einer Prüfung.
+- **Ergebnis**, nach einem Kampf: der Spruch des Siegers wird von selbst gesagt und ist
+  auch die erste Zeile des Behaltenen, die Tasten sagen ihn also noch einmal. Danach die
+  Boni und Punkte, eine Zeile pro Eintrag.
+- **Credits**: zu lang, um sie im Tempo des Bildschirms zu lesen. F3 und F2 gehen sie
+  seitenweise durch.
+- **Spielerdaten**: die Charakterübersicht und die Ränge, eine Zeile pro Eintrag. Das
+  Profil wird nur mit F1 bis F3 gelesen, weil dort die Pfeile das Menü bewegen.
+- **Reihenfolge wählen**: F1 wiederholt, gegen wen gekämpft wird.
+- **Hinweise**: F1 sagt die Nachricht, ihre Details, falls vorhanden, und die gewählte
+  Option. F2 die Nachricht und die Option. F3 nur die Details.
 
 ## Ein Problem melden
 
-Drücke im Spiel **F6**, um das Protokoll einzuschalten, **F9** in dem Moment, in dem etwas
-falsch vorgelesen wird, und beende dann normal. Das Protokoll ist `KofXIVReader.log` im
-Spielordner, die vorige Sitzung liegt daneben als `KofXIVReader.prev.log`. Es verzeichnet,
-was das Spiel angezeigt hat, in welchem Feld, von welchem Bildschirm und was die Mod dazu
-gesagt hat — genug, um zu sehen, was sie hätte sagen sollen. Du musst nicht aufschreiben,
-was du gehört hast: im Protokoll steht der genaue Wortlaut.
+Drücke **F9** in dem Moment, in dem etwas falsch gelesen wird, beende das Spiel normal und
+schicke `KofXIVReader.log` aus dem Spielordner (die vorige Sitzung liegt daneben als
+`KofXIVReader.prev.log`). Du musst nicht aufschreiben, was du gehört hast: das Protokoll
+enthält den genauen Wortlaut.
 
 ## Quellcode
 
-Der Quellcode ist noch nicht öffentlich. Er wird es, sobald die Mod im Gebrauch angekommen
-ist; das ist eine Phase, keine Grundsatzentscheidung. Was hier erscheint, darf frei
-heruntergeladen und benutzt werden.
+Der Quellcode ist noch nicht öffentlich; das wird er, sobald sich die Mod im Gebrauch
+bewährt hat. Was hier erscheint, ist frei herunterzuladen und zu benutzen.
 
-Die Mod bringt zwei fremde Dateien mit, `prism.dll` und `tolk.dll`, beide von
-[PRISM](https://github.com/ethindp/prism) unter der Mozilla Public License 2.0 — siehe
-[THIRD-PARTY.md](THIRD-PARTY.md).
-
-## Quellcode
-
-Der Quellcode ist noch nicht öffentlich. Er wird es, sobald die Mod im Gebrauch angekommen
-ist; das ist eine Phase, keine Grundsatzentscheidung. Was hier erscheint, darf frei
-heruntergeladen und benutzt werden.
-
-Die Mod bringt zwei fremde Dateien mit, `prism.dll` und `tolk.dll`, beide von
-[PRISM](https://github.com/ethindp/prism) unter der Mozilla Public License 2.0 — siehe
+Die Mod enthält zwei fremde Dateien, `prism.dll` und `tolk.dll`, beide aus
+[PRISM](https://github.com/ethindp/prism) unter der Mozilla Public License 2.0: siehe
 [THIRD-PARTY.md](THIRD-PARTY.md).
 
 ## Übersetzungen
 
-Dieses README gibt es in allen Sprachen, die das Spiel unterstützt. Nur die englische und
-die spanische Fassung wurden von Sprechern geprüft; die übrigen nicht, und Korrekturen sind
-willkommen: ein unbeholfener Satz lässt sich verbessern, eine fehlende Sprache lässt ihren
-Spielern nichts zu verbessern.
+Diese README erscheint in jeder Sprache, die das Spiel unterstützt. Nur die englische und
+die spanische wurden von Sprechern geprüft; Korrekturen an den übrigen sind willkommen.

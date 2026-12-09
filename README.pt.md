@@ -9,147 +9,130 @@
 > bem-vindas.
 
 Um mod de leitor de tela para **THE KING OF FIGHTERS XIV** (Steam, PC). Ele lê os menus, a
-história, as listas e o texto da tela com o leitor de tela que você já usa — NVDA, JAWS e os
-demais — para que o jogo possa ser jogado sem ver.
+história, as listas de comandos, os desafios e o texto da tela com o leitor de tela que você
+já usa (NVDA, JAWS, ...), no idioma em que o jogo está.
 
-Ele fala **no idioma em que o jogo está**, qualquer um dos onze, porque quase tudo o que diz
-é o texto do próprio jogo e não palavras do mod.
+Por Bruno Broiero, com a ajuda de Claude.
 
-## O que ele lê
+## O que ele faz
 
-- **Menus e opções**: a tela em que você entrou, o item em foco e sua descrição; o nome de
-  uma configuração, em que valor está e o que a mudança fez.
-- **Controles**: a tela de controles, pelas opções e pelo menu de pausa — qual
-  dispositivo cada jogador usa, a que cada ação está atribuída, e a própria atribuição:
-  a tecla ou o botão tomado e o que ele deslocou. As teclas do teclado são lidas como o
-  jogo as escreve. Os botões de um controle ainda não são lidos — as atribuições que o
-  jogo entrega à sua tela ainda estão sendo decifradas —, por isso as linhas de um
-  controle dizem só a ação.
-- **Modo história**: cada linha de diálogo e cada final — sem voz neste jogo e, portanto,
-  inacessíveis sem isso.
-- **Listas de comandos**: como se executa um golpe, em cinco notações (F10 alterna entre
-  elas): as palavras do jogo, arcade, arcade simplificada, FGC, FGC simplificada.
-- **Desafios e tutorial**: o combo pedido, passo a passo, e o texto de cada lição com os
-  comandos dentro da frase.
-- **Seleção de personagens**: os lutadores, o painel de personalização (cor e traje) e a
-  tela de ordem, com quem é o adversário e os estágios de chefe de três contra um.
-- **Dados do jogador**: registros, rankings, seu perfil e sua ficha, registros e dados de
-  personagem.
-- **Galeria**: ilustrações, itens, filmes e sons, e o que ainda está bloqueado.
-- **A luta em si, quando você pede**: vida, barras de poder e o cronômetro do ataque de
-  tempo, lidos do próprio HUD do jogo (veja as teclas abaixo).
-- **Online**: o menu, a partida ranqueada com sua pergunta inicial e suas configurações de
-  busca, a lista de batalhas, os replays com as equipes que os jogaram, e o perfil online.
+- **Menus e opções**: a tela em que você está, a entrada em foco e sua descrição, cada
+  configuração e seu valor.
+- **Controles**: qual dispositivo cada jogador usa e a que cada ação está atribuída, tanto
+  teclas do teclado quanto botões do controle.
+- **Modo história**: cada linha de diálogo e cada final.
+- **Listas de comandos**: como cada golpe é executado, em cinco notações (F10 alterna).
+- **Desafios e tutorial**: o combo pedido, passo a passo, e o texto de cada lição.
+- **Seleção de personagem, dados do jogador, galeria, menus online e replays.**
+- **A luta, a pedido**: vida, barras de poder e o relógio do ataque de tempo (veja as
+  teclas).
 - **Avisos, confirmações e mensagens do sistema**, onde aparecerem.
 
-As dicas de botões, o preenchimento de layout e os contadores de página **não** são lidos,
-de propósito.
+## Download
 
-## O que ainda não cobre
-
-- **As salas online**: partida livre e treino online — a lista de jogadores, a fila e as
-  telas de espera.
-- **As telas em volta de uma partida online**: o adversário encontrado e os resultados
-  online com pontos de rank. As duas exigem outra pessoa, então nenhuma foi testada.
-- **Assistir a um replay**: os controles da reprodução.
-
-## Requisitos
-
-- A versão da Steam para PC de KOF XIV.
-- Um leitor de tela em execução (NVDA, JAWS, ...). O mod fala por meio do
-  [PRISM](https://github.com/ethindp/prism), que usa o que estiver ativo.
-- Windows x64.
+A versão mais recente está em [Releases](../../releases): um zip com os três arquivos
+abaixo e este README em todos os idiomas do jogo.
 
 ## Instalação
 
-Copie três arquivos para a pasta do jogo, ao lado de `kofxiv.exe`:
+É preciso a versão Steam para PC de KOF XIV, Windows x64 e um leitor de tela em execução.
+
+Copie os três arquivos do zip para a pasta do jogo, ao lado de `kofxiv.exe`:
 
 ```
-winmm.dll     o mod
-prism.dll     PRISM
-tolk.dll      a ponte do PRISM com NVDA e JAWS
+winmm.dll
+prism.dll
+tolk.dll
 ```
 
-Nada mais muda, e nenhum arquivo do jogo é modificado ou renomeado. Para desinstalar,
-apague esses três arquivos.
+Inicie o jogo. O mod diz "KOF XIV Reader" assim que está funcionando. Nenhum arquivo do
+jogo é modificado ou renomeado.
 
-O mod é carregado porque o jogo usa `winmm.dll`; a cópia que fica na pasta do jogo repassa
-todas as funções dessa biblioteca para a verdadeira, a de `System32`, de modo que nada mais
-no processo percebe que ela está ali.
+Para desinstalar, apague esses três arquivos.
 
 ## Teclas
 
+Fora de uma luta:
+
 | Tecla | O que faz |
 |-------|-----------|
-| Cima / Baixo | Percorrem o que a tela guarda — uma lista de comandos, uma tabela de pontos, os créditos. Com uma caixa de diálogo aberta, movem o cursor dela |
-| F1 | Diz tudo o que a tela guarda. Com uma caixa de diálogo: a mensagem, o que ela mostra (os jogadores de um replay, a data e o modo) e a opção em foco |
-| F2 | Um passo para trás. Com uma caixa de diálogo: a mensagem e a opção em foco |
-| F3 | Um passo para frente. Com uma caixa de diálogo: o que ela mostra sobre aquilo que pergunta |
-| Analógico direito, na luta | Por lado, como as barras aparecem na tela: à esquerda a vida do jogador 1, à direita a do jogador 2; para cima as barras de poder do jogador 1, para baixo as do jogador 2 |
-| Clique do analógico direito, na luta | Os dois jogadores juntos: "PLAYER 1, 62%, POWER 2, PLAYER 2, 40%, POWER 1". No ataque de tempo, o tempo decorrido |
-| Analógico direito, fora da luta | F1 a F3 no controle: cima é F2, baixo é F3, esquerda e direita são F1, e o clique muda a notação como o F10. Em um desafio ou uma lição continua assim, inclusive o clique: ali as direções são do personagem, e os comandos importam mais que as barras |
-| F10 | Muda como um comando é dito, entre as cinco notações |
-| F11, ou os dois cliques dos sticks no controle | Desliga o leitor inteiro, e liga de novo. Desligado não diz nada; estas duas continuam respondendo, e cada partida começa com o leitor ligado |
+| F1, ou analógico direito para a esquerda ou a direita | Lê tudo o que a tela tem para ler |
+| F2, ou analógico direito para cima | Item anterior |
+| F3, ou analógico direito para baixo | Próximo item |
+| Cima / Baixo | O mesmo que F2 e F3, nas telas em que as setas não movem nada: listas de comandos, tabelas, créditos |
+| F10, ou clique do analógico direito | Muda como os comandos são ditos, entre cinco notações |
+
+Em uma luta, as mesmas teclas leem a vida e as barras de power (POWER) do jogo:
+
+| Tecla | O que faz |
+|-------|-----------|
+| F1, ou clique do analógico direito | Os dois jogadores: vida e power. No Ataque ao tempo, o tempo decorrido |
+| F2, ou analógico direito para a esquerda | Vida do jogador 1 |
+| F3, ou analógico direito para cima | Power do jogador 1 |
+| F4, ou analógico direito para a direita | Vida do jogador 2 |
+| F5, ou analógico direito para baixo | Power do jogador 2 |
+| F10 | Muda a notação dos comandos |
+
+Em um desafio e no tutorial, as teclas continuam lendo o combo e a lição, não a vida:
+veja a próxima seção.
+
+Sempre:
+
+| Tecla | O que faz |
+|-------|-----------|
+| F11, ou os dois cliques dos analógicos juntos | Desliga o leitor e o liga de novo. Cada partida começa com o leitor ligado |
 | F7 | Para de falar |
-| F8 | Diz qual leitor de tela o mod encontrou — ouvir algo já significa que o mod está funcionando |
-| F9 | Marca este momento no log, em silêncio: "o problema é aqui" |
-| F5 | Diagnóstico: despejar as próximas traduções e perguntar ao filme o que o mod não consegue ler |
-| F6 | Liga ou desliga o log de diagnóstico (ligado por padrão) |
+| F8 | Diz qual leitor de tela o mod encontrou |
+| F9 | Marca este momento no log, em silêncio: "o problema está aqui" |
 
-No **sobrevivência**, F1 a F3 e as direções do analógico dizem a vida restante em
-porcentagem; no **ataque de tempo**, o tempo decorrido, no formato dos resultados.
+## O que F1, F2, F3 e o analógico direito leem
 
-O que uma tela guarda termina nas suas pontas em vez de voltar ao começo: passar do último
-trecho não diz nada, e voltar antes do primeiro também não. Esse silêncio é onde começa e
-onde termina — os passos de um combo, as frases de uma lição, as linhas de uma tabela. O que
-está guardado como uma peça única não tem pontas e é dito inteiro cada vez que você pede.
+Muitas telas mostram mais do que está sob o cursor: uma lista de comandos, a tabela de um
+resultado, os créditos, o combo de um desafio. O mod não lê tudo isso ao chegar, porque
+seria longo demais. Ele guarda e entrega com estas teclas: F3 avança um item, F2 volta ao
+anterior e F1 diz tudo de uma vez. No fim, F3 não diz nada: é assim que se sabe que não
+há mais. No controle, o analógico direito faz o mesmo: baixo é F3, cima é F2, esquerda ou
+direita é F1.
 
-**O mod não tem palavras próprias.** Tudo o que ele diz é texto do jogo, no idioma do jogo,
-ou um nome. Onde ele teria de dizer algo seu — uma tecla de leitura apertada sem nada para
-ler, uma marca colocada no log — ele não diz nada, e o silêncio é a resposta. O que liga e
-desliga responde com as palavras do próprio jogo.
+O que é um item depende da tela:
 
-## O que o mod escreve
-
-`KofXIVReader.learned`, ao lado do log, guarda as poucas coisas que o jogo mostra uma única
-vez: quais lutadores têm linha de traje no painel de personalização. O jogo desenha essa
-linha na primeira vez que ela precisa aparecer e nunca mais a menciona, então vê-la é o
-único jeito de saber. Anotar isso faz o mod ficar atrasado uma vez, e não a cada início.
-Apague o arquivo para que ele aprenda tudo de novo.
-
-`KofXIVReader.settings`, ao lado, guarda o que você escolheu, e não o que o jogo mostrou:
-por enquanto, a notação em que os comandos são lidos. O leitor desligado não é guardado de
-propósito: um mod que lembrasse disso começaria um jogo mudo sem nada que explicasse por
-quê.
+- **Lista de comandos** (pelo menu de pausa): cada golpe com seu comando. Cima e Baixo
+  também funcionam. Esquerda e Direita mudam de página, como no jogo. F10 muda a notação
+  e repete o golpe na nova.
+- **Desafio**: cada passo do combo. Ao começar, o combo é dito inteiro. Durante a luta,
+  teclas e analógico ficam com o combo em vez da vida: F3 ou analógico para baixo o
+  próximo passo, F2 ou para cima o anterior, F1 ou para um lado o combo inteiro, e o
+  clique muda a notação. As setas movem o lutador, não o leitor. Se abrir a lista de
+  comandos pela pausa, as teclas leem a lista; ao fechá-la, o combo volta.
+- **Tutorial**: cada frase da lição. Teclas e analógico como em um desafio.
+- **Resultado**, ao fim de uma luta: a fala do vencedor é dita sozinha, e também é a
+  primeira linha do que fica guardado, então as teclas a repetem. Depois vêm os bônus e
+  os pontos, uma linha por item.
+- **Créditos**: longos demais para ler na velocidade da tela. F3 e F2 percorrem por
+  páginas.
+- **Dados do jogador**: os dados do personagem e os ranks, uma linha por item. O perfil
+  só se lê com F1 a F3, porque ali as setas movem o menu.
+- **Selecionar ordem**: F1 repete contra quem é a luta.
+- **Avisos**: F1 diz a mensagem, seus detalhes se houver, e a opção selecionada. F2, a
+  mensagem e a opção. F3, só os detalhes.
 
 ## Relatar um problema
 
-Aperte **F6** no jogo para ligar o log, **F9** no momento em que algo é lido errado, e então
-saia normalmente. O log é `KofXIVReader.log`, na pasta do jogo, e a sessão anterior fica ao
-lado como `KofXIVReader.prev.log`. Ele registra o que o jogo mostrou, em qual campo, de qual
-tela veio e o que o mod disse a respeito — o bastante para ver o que ele deveria ter dito.
-Não precisa escrever o que você ouviu: o log já tem as palavras exatas.
+Pressione **F9** no momento em que algo for lido errado, feche o jogo normalmente e envie
+`KofXIVReader.log` da pasta do jogo (a sessão anterior fica guardada como
+`KofXIVReader.prev.log`). Não é preciso anotar o que você ouviu: o log tem as palavras
+exatas.
 
 ## Código-fonte
 
-O código-fonte ainda não é público. Será, quando o mod estiver firmado no uso; é uma etapa,
-não uma decisão definitiva. O que é publicado aqui é livre para baixar e usar.
+O código ainda não é público; será quando o mod estiver consolidado no uso. O que é
+publicado aqui é livre para baixar e usar.
 
-O mod leva dois arquivos que não são dele, `prism.dll` e `tolk.dll`, ambos do
-[PRISM](https://github.com/ethindp/prism) sob a licença Mozilla Public License 2.0 — veja
-[THIRD-PARTY.md](THIRD-PARTY.md).
-
-## Código-fonte
-
-O código-fonte ainda não é público. Será, quando o mod estiver firmado no uso; é uma etapa,
-não uma decisão definitiva. O que é publicado aqui é livre para baixar e usar.
-
-O mod leva dois arquivos que não são dele, `prism.dll` e `tolk.dll`, ambos do
-[PRISM](https://github.com/ethindp/prism) sob a licença Mozilla Public License 2.0 — veja
+O mod traz dois arquivos que não são dele, `prism.dll` e `tolk.dll`, ambos do
+[PRISM](https://github.com/ethindp/prism) sob a Mozilla Public License 2.0: veja
 [THIRD-PARTY.md](THIRD-PARTY.md).
 
 ## Traduções
 
-Este README existe em todos os idiomas que o jogo suporta. Apenas o inglês e o espanhol
-foram revisados por quem os fala; os outros não, e correções são bem-vindas: uma frase
-desajeitada se corrige, e um idioma ausente não deixa aos seus jogadores nada para corrigir.
+Este README é publicado em todos os idiomas do jogo. Só as versões em inglês e espanhol
+foram revisadas por um falante; correções às outras são bem-vindas.
