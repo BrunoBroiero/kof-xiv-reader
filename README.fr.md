@@ -47,7 +47,7 @@ tolk.dll
 Lancez le jeu. Le mod dit « KOF XIV Reader » dès qu'il fonctionne. Aucun fichier du jeu
 n'est modifié ni renommé.
 
-Pour désinstaller, supprimez ces trois fichiers.
+Pour désinstaller, supprimez ces trois fichiers, et le dossier `docs` s'il est là.
 
 ## Touches
 

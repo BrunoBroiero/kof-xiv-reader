@@ -44,7 +44,7 @@ tolk.dll
 Start the game. The mod says "KOF XIV Reader" as soon as it is running. No game file is
 modified or renamed.
 
-To uninstall, delete those three files.
+To uninstall, delete those three files, and the `docs` folder if it is there.
 
 ## Keys
 
