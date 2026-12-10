@@ -24,6 +24,7 @@ Di Bruno Broiero, con l'aiuto di Claude.
 - **Liste di comandi**: come si esegue ogni mossa, in cinque notazioni (F10 le cambia).
 - **Prove e tutorial**: la combo richiesta, passo per passo, e il testo di ogni lezione.
 - **Selezione del personaggio, dati del giocatore, galleria, menu online e replay.**
+- **Descrizioni**: con il cursore su un personaggio o su uno scenario, F2, F3 o la levetta destra dicono che aspetto ha.
 - **Il combattimento, a richiesta**: vita, barre di potenza e il cronometro della modalità
   a tempo (vedi i tasti).
 - **Avvisi, conferme e messaggi di sistema**, ovunque compaiano.

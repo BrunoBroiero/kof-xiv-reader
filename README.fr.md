@@ -23,6 +23,7 @@ Par Bruno Broiero, avec l'aide de Claude.
 - **Listes de commandes** : comment chaque coup s'exécute, en cinq notations (F10 change).
 - **Défis et tutoriel** : le combo demandé, étape par étape, et le texte de chaque leçon.
 - **Sélection du personnage, données du joueur, galerie, menus en ligne et replays.**
+- **Descriptions** : avec le curseur sur un combattant ou un stage, F2, F3 ou le stick droit disent à quoi il ressemble.
 - **Le combat, à la demande** : vie, barres de puissance et chrono de l'attaque chrono
   (voir les touches).
 - **Avis, confirmations et messages système**, où qu'ils apparaissent.

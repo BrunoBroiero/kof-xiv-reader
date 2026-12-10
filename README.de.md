@@ -26,6 +26,7 @@ Von Bruno Broiero, mit Hilfe von Claude.
 - **Trials und Tutorial**: die verlangte Kombo, Schritt für Schritt, und der Text jeder
   Lektion.
 - **Charakterwahl, Spielerdaten, Galerie, Online-Menüs und Wiederholungen.**
+- **Beschreibungen**: Steht der Cursor auf einem Kämpfer oder einer Stage, sagen F2, F3 oder der rechte Stick, wie er oder sie aussieht.
 - **Der Kampf, auf Abruf**: Leben, Powerbalken und die Uhr des Zeitangriffs (siehe
   Tasten).
 - **Hinweise, Bestätigungen und Systemmeldungen**, wo immer sie erscheinen.

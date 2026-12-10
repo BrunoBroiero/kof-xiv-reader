@@ -24,6 +24,7 @@ Por Bruno Broiero, com a ajuda de Claude.
 - **Listas de comandos**: como cada golpe é executado, em cinco notações (F10 alterna).
 - **Desafios e tutorial**: o combo pedido, passo a passo, e o texto de cada lição.
 - **Seleção de personagem, dados do jogador, galeria, menus online e replays.**
+- **Descrições**: com o cursor sobre um personagem ou um cenário, F2, F3 ou o analógico direito dizem como ele é.
 - **A luta, a pedido**: vida, barras de poder e o relógio do ataque de tempo (veja as
   teclas).
 - **Avisos, confirmações e mensagens do sistema**, onde aparecerem.

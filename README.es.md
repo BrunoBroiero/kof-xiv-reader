@@ -21,6 +21,7 @@ Autor: Bruno Broiero, con ayuda de Claude.
   entre ellas).
 - **Pruebas y tutorial**: el combo que se pide, paso a paso, y el texto de cada lección.
 - **Selección de personaje, datos del jugador, galería, menús en línea y repeticiones.**
+- **Descripciones**: con el cursor sobre un personaje o un escenario, F2, F3 o el stick derecho dicen cómo se ve.
 - **La pelea, a pedido**: vida, barras de poder y el tiempo en Tiempo de ataque (ver las
   teclas).
 - **Avisos, confirmaciones y mensajes del sistema**, donde aparezcan.

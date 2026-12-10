@@ -21,6 +21,7 @@ By Bruno Broiero, with help from Claude.
 - **Trials and the tutorial**: the combo being asked for, step by step, and each lesson's
   text.
 - **Character select, player data, gallery, online menus and replays.**
+- **Descriptions**: with the cursor on a fighter or a stage, F2, F3 or the right stick say what it looks like.
 - **The fight, on request**: life, power bars and the time attack clock (see the keys).
 - **Notices, confirmations and system messages**, wherever they appear.
 
