@@ -38,6 +38,8 @@ abaixo e este README em todos os idiomas do jogo.
 
 É preciso a versão Steam para PC de KOF XIV, Windows x64 e um leitor de tela em execução.
 
+**Só há suporte para cópias oficiais.** O mod foi feito para a versão oficial atual do jogo. Em uma cópia crackeada, modificada ou desatualizada ele pode funcionar mal, e os problemas que só acontecem nela não serão corrigidos.
+
 Copie os três arquivos do zip para a pasta do jogo, ao lado de `kofxiv.exe`:
 
 ```

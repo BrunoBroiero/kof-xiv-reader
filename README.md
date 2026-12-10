@@ -34,6 +34,8 @@ this README in every language the game supports.
 
 You need the Steam PC version of KOF XIV, Windows x64 and a running screen reader.
 
+**Only official copies are supported.** The mod is made for the current official version of the game. On a cracked, modified or outdated copy it can misbehave, and problems that only happen there will not be fixed.
+
 Copy the three files from the zip into the game folder, next to `kofxiv.exe`:
 
 ```
